@@ -1,11 +1,16 @@
-# Someone's Lab
+<a href="https://someoneslab.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/someoneslab/.github/main/profile/assets/lab-dark.svg">
+    <img src="https://raw.githubusercontent.com/someoneslab/.github/main/profile/assets/lab-light.svg" alt="Someone’s Lab" width="100%">
+  </picture>
+</a>
 
-_Are you someone?_
+We build software for people who connect machines, work with production data, and design operator screens.
 
-A place for ideas that need to be tried.
+### Tools for Ignition 8.3
 
-We're following a few questions and building things to see where they lead. What comes out of the lab is still taking shape.
+- [MQTT Publishers](https://github.com/someoneslab/ignition-mqtt) publish tag data to an MQTT broker using a unified namespace or Sparkplug B.
+- [Ignition MCP](https://github.com/someoneslab/ignition-mcp) connects AI clients to a Gateway and adds an optional chat panel to Designer.
+- [WebDevCompat](https://github.com/someoneslab/ignition-webdev) serves project files and runs Python HTTP endpoints.
 
-For now, the work is behind closed doors. We'll share more when it's ready.
-
-[Look around](https://someoneslab.com/) · [Say hello](mailto:hello@someoneslab.com)
+[Visit Someone’s Lab](https://someoneslab.com/) · [Say hello](mailto:hello@someoneslab.com)
